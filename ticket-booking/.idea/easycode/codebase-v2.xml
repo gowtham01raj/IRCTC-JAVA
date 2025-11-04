@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/src/main/java/ticket/booking/entities/Ticket.java;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/entities/Train.java;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/entities/User.java;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/localDb/trains.json;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/localDb/users.json;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/services/TrainService.java;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/services/UserBookingService.java;C:/Users/gowth/OneDrive/Desktop/IRCTC/ticket-booking/src/main/java/ticket/booking/Main.java" />
+  </component>
+</project>
